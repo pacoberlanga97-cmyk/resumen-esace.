@@ -1,0 +1,119 @@
+<!doctype html><html lang="es"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Resumen ESACE · MOVINS / BAPLIE</title><style>
+:root{font-family:system-ui,Segoe UI,Arial,sans-serif;color:#14273b;background:#f3f6fa}*{box-sizing:border-box}body{margin:0}header{background:#103c60;color:white;padding:24px max(20px,calc((100vw - 1200px)/2))}h1{font-size:25px;margin:0 0 7px}header p{margin:0;color:#d4e7f5}main{max-width:1200px;margin:22px auto;padding:0 18px}.panel{background:white;border:1px solid #dce5ee;border-radius:12px;padding:19px;margin-bottom:16px;box-shadow:0 2px 8px #16304b0b}.drop{border:2px dashed #7fa5c3;border-radius:10px;padding:25px;text-align:center;background:#f8fbfe;cursor:pointer}.drop.drag{background:#e6f4ff;border-color:#1769a7}input[type=file]{max-width:100%}button,select,input[type=text]{font:inherit;border:1px solid #b9ccdb;border-radius:7px;padding:9px 12px;background:white;color:#163b5b}button{cursor:pointer;background:#125b91;color:white;border:0}button.secondary{background:#e9f2f8;color:#174d75}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #efb44a;outline-offset:2px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.row>*{min-width:0}label{font-weight:600}.muted{color:#607589;font-size:13px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}.stat{background:#eaf3fa;border-radius:9px;padding:13px}.stat b{display:block;font-size:26px;color:#134e79}.stat small{color:#526c82}.tablewrap{overflow:auto;max-height:520px;border:1px solid #dce5ee;border-radius:8px}table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px 10px;text-align:left;border-bottom:1px solid #e4ebf1;white-space:nowrap}th{position:sticky;top:0;background:#eaf2f8;color:#21465f;z-index:1}td.num{text-align:right;font-variant-numeric:tabular-nums}tr:nth-child(even){background:#f9fbfd}.warning{color:#915e00;background:#fff4d6;padding:10px;border-radius:7px;margin-top:10px}.ok{color:#126143}.error{color:#a62929}details{margin-top:12px}summary{cursor:pointer;font-weight:650}textarea{width:100%;min-height:85px;border:1px solid #b9ccdb;border-radius:8px;padding:9px;font:13px ui-monospace,monospace} .badge{display:inline-block;border-radius:15px;background:#dceefb;padding:3px 9px;font-size:12px;margin:3px}.hidden{display:none} .spacer{margin-top:13px}@media(max-width:600px){header{padding:22px 18px}h1{font-size:21px}.panel{padding:14px}}
+
+.operation{border:2px solid #d4e4ee;border-radius:14px;padding:18px;margin-bottom:18px;background:white}.operation.load{border-top:7px solid #19794f}.operation.discharge{border-top:7px solid #1769a8}.ophead{display:flex;flex-wrap:wrap;gap:15px;align-items:center;justify-content:space-between}.ophead h2{margin:0;font-size:24px}.ophead p{margin:5px 0;color:#65778a}.bigcount{font-size:34px;font-weight:800}.load .bigcount{color:#19794f}.discharge .bigcount{color:#1769a8}.opgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:12px;margin:16px 0}.opcard{border:1px solid #dce6ef;border-radius:10px;padding:14px;background:#f8fbfd}.opcard h3{margin:0 0 9px;font-size:17px}.opcard .n{font-size:24px;font-weight:750;color:#174b6e}.chip{display:inline-block;background:#e4eef7;color:#17466b;padding:3px 8px;border-radius:7px;margin:3px 4px 3px 0;font-size:12px}.mini{font-size:12px;color:#62798b}.isoline{display:flex;justify-content:space-between;gap:8px;border-top:1px solid #e4eaf0;padding:7px 0}.isoline strong{font-size:14px}.operation details{margin-top:12px}.operation summary{padding:8px;background:#edf4f9;border-radius:7px}.operation .tablewrap{margin-top:10px}
+
+/* Identidad visual fija por operador, igual en carga y descarga. */
+.opcard.operator-colored{border:2px solid var(--op-accent);border-left:8px solid var(--op-accent);background:var(--op-soft);overflow:hidden}
+.opcard.operator-colored h3{background:var(--op-accent);color:#fff;margin:-1px -1px 12px;padding:12px 14px;border-radius:6px 6px 0 0}
+.opcard.operator-colored .isoline{border-color:var(--op-accent)}
+.opcard.operator-colored .n{color:#14273b}
+
+input[type=file]{display:block;width:100%;font-size:16px;padding:13px;background:#fff;border:1px solid #91b5ce;border-radius:12px;margin:14px auto}
+input[type=file]::file-selector-button{background:#125b91;color:#fff;border:0;border-radius:10px;padding:13px;margin-right:10px;font-weight:700}
+button,select,input[type=text],textarea{font-size:16px;min-height:44px}
+summary{padding:12px 0;cursor:pointer}
+@media(max-width:640px){body{font-size:16px}header{padding:20px 16px}h1{font-size:23px}main{margin:12px auto;padding:0 10px}.panel{padding:14px}.drop{padding:17px 12px}.row button{flex:1 1 140px;min-height:49px}.row input[type=text],.row select{width:100%;flex:1 1 100%}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.operation{padding:12px}.opgrid{grid-template-columns:minmax(0,1fr)}.tablewrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}table{min-width:650px}th,td{padding:11px 9px}}
+</style></head><body><header><h1>Resumen ESACE para iPhone</h1><p>MOVINS: carga desde ESACE · BAPLIE: descarga en ESACE · Análisis local de archivos EDI</p></header><main>
+<section class="panel"><div id="drop" class="drop"><p><strong>Selecciona MOVINS o BAPLIE desde tu iPhone</strong></p><p class="muted">Abre esta página en Safari (no en la vista previa de Archivos). Pulsa Elegir archivos y busca los .EDI en Archivos. También acepta .TXT. Los datos se procesan en el dispositivo.</p><input id="files" type="file" accept=".edi,.EDI,.txt,.TXT,text/plain,application/octet-stream" multiple aria-label="Seleccionar archivos EDI"></div><p id="selectedFiles" class="muted" aria-live="polite">Ningún archivo seleccionado</p><p class="muted">Si el archivo aparece seleccionado pero no hay datos, revisa el aviso de lectura debajo del botón Analizar.</p><div class="row spacer"><button id="analyze">Analizar archivos</button><button id="clear" class="secondary">Limpiar</button><span id="message" aria-live="polite" class="muted">Sin archivos analizados.</span></div><details><summary>Equivalencias de operadores (editables)</summary><p class="muted">Una por línea: código EDI = nombre mostrado. Los códigos desconocidos se muestran tal como vienen, nunca se asignan automáticamente a otra naviera.</p><textarea id="maps" spellcheck="false">NIS=NISA
+GPM=TAS
+MSE=MSE
+ACL=ALX
+ALX=ALX
+JSV=JSV
+WEC=WEC
+COS=WEC</textarea><p class="muted">Cambia una equivalencia y pulsa «Actualizar resumen» sin volver a cargar el archivo.</p><button id="refresh" class="secondary">Actualizar resumen</button></details></section>
+<section id="results" class="hidden"><div class="panel"><h2>Resumen general</h2><div id="stats" class="stats"></div><div id="fileinfo"></div><div id="alerts"></div></div><div class="panel"><div class="row"><h2 style="margin-right:auto">Operaciones separadas</h2><label for="group">Orden del detalle</label><select id="group"><option value="operator">Operador → ISO → puertos</option><option value="iso">ISO → operador → puertos</option><option value="port">Puertos → operador → ISO</option></select><button id="csv">Descargar resumen CSV</button></div><p class="muted">Primero verás las cantidades por operador e ISO. Abre «Ver desglose por puertos» cuando necesites más detalle.</p></div><div id="loadSection" class="operation load"></div><div id="dischargeSection" class="operation discharge"></div><div class="panel"><div class="row"><h2 style="margin-right:auto">Detalle de unidades ESACE</h2><label for="search">Buscar</label><input id="search" type="text" placeholder="Operador, ISO, puerto, matrícula..."><button id="detailscsv" class="secondary">Descargar detalle CSV</button></div><p class="muted">Solo aparecen las unidades que cumplen el filtro ESACE del tipo de mensaje.</p><div id="detail" class="tablewrap"></div></div></section>
+<footer class="muted" style="padding:8px 0 25px">Criterio: MOVINS = LOC+9 ESACE (puerto de carga); BAPLIE = LOC+11 ESACE (puerto de descarga). EQD estado 4 = vacío, 5 = lleno. Los datos ausentes quedan señalados.</footer></main><script>
+'use strict';
+const $=id=>document.getElementById(id);let parsed=[],reports=[];
+const norm=s=>String(s??'').trim().toUpperCase();
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function splitEDI(text){
+  // EDIFACT release character ? escapes the following separator.
+  let term="'",component=':',element='+',release='?';let start=text.indexOf('UNA');
+  if(start>=0&&start<100&&text.length>=start+9){component=text[start+3];element=text[start+4];release=text[start+6];term=text[start+8];text=text.slice(0,start)+text.slice(start+9);}
+  let seg=[],buf='',escaped=false;
+  for(const c of text){if(escaped){buf+=c;escaped=false;continue;}if(c===release){escaped=true;continue;}if(c===term){if(buf.trim())seg.push(buf.trim());buf='';}else buf+=c;}
+  if(buf.trim())seg.push(buf.trim());return {segments:seg,element,component};
+}
+function parseEDI(text,name){
+ const {segments,element,component}=splitEDI(text);const parts=s=>s.split(element),code=v=>norm(String(v||'').split(component)[0]);
+ let type='',vessel='',voyage='',globalPort='',current=null,units=[],issues=[];
+ function finish(){if(current){if(current.eqd){units.push(current);}current=null;}}
+ for(const s of segments){const p=parts(s),tag=norm(p[0]);
+  if(tag==='UNH'){const t=norm(p[2]).split(component)[0];if(t==='MOVINS'||t==='BAPLIE')type=t;}
+  else if(tag==='TDT'&&p[1]==='20'){voyage=p[2]||voyage;const last=p[p.length-1]||'';vessel=last.split(component).slice(-1)[0]||vessel;}
+  else if(tag==='LOC'&&p[1]==='5'&&!current)globalPort=code(p[2]);
+  else if(tag==='LOC'&&p[1]==='147'){finish();current={position:code(p[2]),pol:'',pod:'',iso:'',operator:'',status:'',container:'',weight:'',eqd:false};}
+  else if(tag==='EQD'){
+    if(!current)current={position:'',pol:'',pod:'',iso:'',operator:'',status:'',container:'',weight:'',eqd:false};
+    current.eqd=true;current.container=norm(p[2]).replace(/\s+/g,'');current.iso=code(p[3]);
+    // EQD+CN+id+iso+++4/5; data element 6 is full/empty indicator.
+    current.status=norm(p[6]);
+  }
+  else if(current&&tag==='LOC'&&p[1]==='9')current.pol=code(p[2]);
+  else if(current&&tag==='LOC'&&p[1]==='11')current.pod=code(p[2]);
+  else if(current&&tag==='NAD'&&p[1]==='CA')current.operator=code(p[2]);
+  else if(current&&tag==='MEA'&&p[1]==='WT'){const v=p.find(x=>/^KGM:/i.test(x));if(v)current.weight=v.split(':')[1];}
+ }
+ finish();if(!type){issues.push('No se identifica un mensaje MOVINS o BAPLIE.');return {name,type:'DESCONOCIDO',vessel,voyage,globalPort,total:units.length,selected:[],issues};}
+ const selected=[];for(const u of units){const match=type==='MOVINS'?u.pol==='ESACE':u.pod==='ESACE';if(!match)continue;
+  const flags=[];if(!u.operator)flags.push('Operador sin identificar');if(!u.iso)flags.push('ISO ausente');if(!u.pol||!u.pod)flags.push('Puerto ausente');if(!['4','5'].includes(u.status))flags.push('Estado desconocido');
+  selected.push({...u,type,file:name,vessel,voyage,flags});}
+ if(!selected.length)issues.push('No se encontraron unidades con '+(type==='MOVINS'?'POL ESACE':'POD ESACE')+'.');
+ return {name,type,vessel,voyage,globalPort,total:units.length,selected,issues};
+}
+function mapping(){const m={};for(const line of $('maps').value.split(/\r?\n/)){const a=line.split('=');if(a.length>=2&&norm(a[0]))m[norm(a[0])]=norm(a.slice(1).join('='));}return m;}
+function rows(){const m=mapping();return reports.flatMap(r=>r.selected.map(u=>({...u,operatorLabel:m[u.operator]||u.operator||'SIN OPERADOR',state:u.status==='4'?'VACÍO':u.status==='5'?'LLENO':'DESCONOCIDO'})));}
+function groups(data){const m=new Map();for(const r of data){const key=[r.type,r.operatorLabel,r.iso||'SIN ISO',r.pol||'SIN POL',r.pod||'SIN POD',r.state].join('\u001f');if(!m.has(key))m.set(key,{type:r.type,operator:r.operatorLabel,iso:r.iso||'SIN ISO',pol:r.pol||'SIN POL',pod:r.pod||'SIN POD',state:r.state,count:0});m.get(key).count++;}const order=$('group').value;return [...m.values()].sort((a,b)=>{const keys=order==='iso'?['iso','operator','pol','pod','state','type']:order==='port'?['pol','pod','operator','iso','state','type']:['operator','iso','pol','pod','state','type'];for(const k of keys){const x=a[k].localeCompare(b[k],'es',{numeric:true});if(x)return x;}return 0;});}
+function table(heads,data){return '<table><thead><tr>'+heads.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+data.map(row=>'<tr>'+row.map((v,i)=>'<td'+(typeof v==='number'?' class="num"':'')+'>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';}
+function render(){if(!reports.length){$('results').classList.add('hidden');return;}const data=rows(),g=groups(data),empty=data.filter(x=>x.status==='4').length,full=data.filter(x=>x.status==='5').length,unknown=data.length-empty-full;
+ $('results').classList.remove('hidden');$('stats').innerHTML=[['Unidades ESACE',data.length],['Carga MOVINS',data.filter(x=>x.type==='MOVINS').length],['Descarga BAPLIE',data.filter(x=>x.type==='BAPLIE').length],['Vacíos',empty],['Llenos',full],['Operadores',new Set(data.map(x=>x.operatorLabel)).size],['ISO distintos',new Set(data.map(x=>x.iso).filter(Boolean)).size]].map(([k,v])=>'<div class="stat"><b>'+v+'</b><small>'+esc(k)+'</small></div>').join('');
+ $('fileinfo').innerHTML=reports.map(r=>'<div class="spacer"><strong>'+esc(r.name)+'</strong> <span class="badge">'+esc(r.type)+'</span> <span class="badge">'+esc(r.vessel||'Buque no indicado')+'</span> <span class="badge">Viaje: '+esc(r.voyage||'sin dato')+'</span> <span class="muted">'+r.selected.length+' ESACE de '+r.total+' equipos</span></div>').join('');
+ const alerts=[...reports.flatMap(r=>r.issues.map(x=>r.name+': '+x))];if(unknown)alerts.push(unknown+' unidades sin estado lleno/vacío reconocido.');const incomplete=data.filter(r=>r.flags.length);if(incomplete.length)alerts.push(incomplete.length+' unidades ESACE con algún dato pendiente (ver detalle).');
+ $('alerts').innerHTML=alerts.length?'<div class="warning">'+alerts.map(esc).join('<br>')+'</div>':'<p class="ok">Sin incidencias de extracción detectadas en las unidades ESACE.</p>';
+ renderOperation('MOVINS','loadSection',data,g);
+ renderOperation('BAPLIE','dischargeSection',data,g);
+ renderDetail();}
+const operatorPalette={ALX:'#8b3bb0',NISA:'#b45309',JSV:'#087f8c',WEC:'#b42343',TAS:'#2563a6',MSE:'#41752b'};
+const fallbackPalette=['#6d4c9c','#a34b31','#186e69','#76551b','#3d649d','#9b3e75','#52752b','#89522d'];
+function operatorColor(name){const key=norm(name);if(operatorPalette[key])return operatorPalette[key];let hash=0;for(const ch of key)hash=(hash*31+ch.charCodeAt(0))>>>0;return fallbackPalette[hash%fallbackPalette.length];}
+function renderOperation(type,id,data,allGroups){
+ const selected=data.filter(r=>r.type===type),g=allGroups.filter(r=>r.type===type);
+ const isLoad=type==='MOVINS',label=isLoad?'CARGA':'DESCARGA',direction=isLoad?'ESACE → puertos de destino':'Puertos de origen → ESACE';
+ const operators=[...new Set(selected.map(r=>r.operatorLabel))].sort((a,b)=>a.localeCompare(b,'es'));
+ const cards=operators.map(op=>{
+   const items=selected.filter(r=>r.operatorLabel===op),isos=[...new Set(items.map(r=>r.iso||'SIN ISO'))].sort();
+   const lines=isos.map(iso=>{const subset=items.filter(r=>(r.iso||'SIN ISO')===iso),vac=subset.filter(r=>r.status==='4').length,full=subset.filter(r=>r.status==='5').length,unk=subset.length-vac-full;
+     return '<div class="isoline"><strong>'+esc(iso)+'</strong><span>'+subset.length+' uds. <span class="mini">('+vac+' V / '+full+' L'+(unk?' / '+unk+' ?':'')+')</span></span></div>';}).join('');
+   return '<article class="opcard operator-colored" style="--op-accent:'+operatorColor(op)+';--op-soft:'+operatorColor(op)+'12"><h3>'+esc(op)+'</h3><div class="n">'+items.length+' <span class="mini">unidades</span></div>'+lines+'</article>';
+ }).join('');
+ const v=selected.filter(r=>r.status==='4').length,l=selected.filter(r=>r.status==='5').length,unknown=selected.length-v-l;
+ $(id).innerHTML='<div class="ophead"><div><h2>'+(isLoad?'↗ ':'↙ ')+label+' ESACE</h2><p>'+direction+'</p></div><div class="bigcount">'+selected.length+' <span class="mini">unidades</span></div></div><div class="row spacer"><span class="chip">'+v+' vacíos</span><span class="chip">'+l+' llenos</span>'+(unknown?'<span class="chip">'+unknown+' sin estado</span>':'')+'<span class="chip">'+operators.length+' operadores</span></div>'+(cards?'<div class="opgrid">'+cards+'</div>':'<p class="muted">No hay unidades de '+label.toLowerCase()+' para ESACE en los archivos analizados.</p>')+'<details><summary>Ver desglose por puertos e ISO ('+g.length+' grupos)</summary><div class="tablewrap">'+table(['Operador','ISO','POL','POD','Estado','Unidades'],g.map(r=>[r.operator,r.iso,r.pol,r.pod,r.state,r.count]))+'</div></details>';
+}
+function renderDetail(){const q=norm($('search').value),data=rows().filter(r=>!q||[r.file,r.operatorLabel,r.iso,r.pol,r.pod,r.container,r.state].some(v=>norm(v).includes(q)));$('detail').innerHTML=table(['Archivo','Movimiento','Operador','ISO','POL','POD','Estado','Contenedor','Peso kg','Posición','Avisos'],data.slice(0,3000).map(r=>[r.file,r.type==='MOVINS'?'CARGA':'DESCARGA',r.operatorLabel,r.iso||'PENDIENTE',r.pol||'PENDIENTE',r.pod||'PENDIENTE',r.state,r.container,r.weight,r.position,r.flags.join('; ')]));if(data.length>3000)$('detail').insertAdjacentHTML('beforeend','<p class="warning">Vista limitada a 3000 unidades. El CSV contiene todas.</p>');}
+function csvExport(filename,heads,values){const csv='\ufeff'+[heads,...values].map(row=>row.map(x=>'"'+String(x??'').replace(/"/g,'""')+'"').join(';')).join('\r\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+$('csv').addEventListener('click',()=>csvExport('RESUMEN_ESACE.csv',['Movimiento','Operador','ISO','POL','POD','Estado','Unidades'],groups(rows()).map(r=>[r.type==='MOVINS'?'CARGA':'DESCARGA',r.operator,r.iso,r.pol,r.pod,r.state,r.count])));
+$('detailscsv').addEventListener('click',()=>csvExport('DETALLE_ESACE.csv',['Archivo','Movimiento','Operador','ISO','POL','POD','Estado','Contenedor','Peso kg','Posición','Avisos'],rows().map(r=>[r.file,r.type==='MOVINS'?'CARGA':'DESCARGA',r.operatorLabel,r.iso,r.pol,r.pod,r.state,r.container,r.weight,r.position,r.flags.join('; ')])));
+function readMobileFile(file){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result||''));reader.onerror=()=>reject(new Error('Safari no pudo leer '+file.name));reader.onabort=()=>reject(new Error('Lectura cancelada'));reader.readAsText(file,'UTF-8');});}
+async function analyzeMobile(){
+ const files=Array.from($('files').files||[]);
+ if(!files.length){$('message').textContent='No hay archivos seleccionados. Pulsa Elegir archivos y selecciona un .EDI en Archivos.';return;}
+ const btn=$('analyze');btn.disabled=true;$('message').textContent='Leyendo '+files.length+' archivo(s)...';reports=[];
+ try{
+  for(const file of files){const text=await readMobileFile(file);if(!text.trim())throw new Error(file.name+' está vacío o no se pudo leer');reports.push(parseEDI(text,file.name));}
+  render();
+  const total=reports.reduce((n,r)=>n+r.selected.length,0);
+  const recognized=reports.filter(r=>r.type==='MOVINS'||r.type==='BAPLIE').length;
+  $('message').textContent=total?('Resumen generado: '+total+' unidades ESACE de '+files.length+' archivo(s).'):(recognized?('Archivos leídos, pero 0 unidades ESACE. Comprueba el aviso en el resumen.'):('No se identificó MOVINS ni BAPLIE. Comprueba que el archivo es EDI EDIFACT.'));
+  $('results').scrollIntoView({behavior:'smooth',block:'start'});
+ }catch(e){$('message').textContent='No se pudo generar el resumen: '+e.message;render();}
+ finally{btn.disabled=false;}
+}
+$('analyze').addEventListener('click',analyzeMobile);
+$('files').addEventListener('change',()=>{const f=Array.from($('files').files||[]);$('selectedFiles').textContent=f.length?f.length+' archivo(s): '+f.map(x=>x.name).join(', '):'Ningún archivo seleccionado';$('message').textContent=f.length?'Archivo seleccionado. Pulsa Analizar archivos.':'Sin archivos seleccionados.';});
+$('refresh').addEventListener('click',render);$('group').addEventListener('change',render);$('search').addEventListener('input',renderDetail);
+$('clear').addEventListener('click',()=>{reports=[];$('files').value='';$('selectedFiles').textContent='Ningún archivo seleccionado';$('search').value='';$('message').textContent='Sin archivos analizados.';render();});
+const drop=$('drop');drop.addEventListener('dragover',e=>{e.preventDefault();drop.classList.add('drag');});drop.addEventListener('dragleave',()=>drop.classList.remove('drag'));drop.addEventListener('drop',e=>{e.preventDefault();drop.classList.remove('drag');if(e.dataTransfer.files.length){$('files').files=e.dataTransfer.files;$('message').textContent=e.dataTransfer.files.length+' archivo(s) listo(s) para analizar.';}});
+</script></body></html>
